@@ -1,2 +1,1 @@
-Saya sedang belajar HTML dari 
-<a href="http://www.sukrialmarosy.com">BelajarMenulis</a>
+<a href="http://digestivehealing.com/__media__/js/netsoltrademark.php?d=https://warteg.my.id/">warteg</a>
